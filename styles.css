@@ -1,0 +1,46 @@
+body {
+	background-color: white;
+}
+
+/* Container for title, dropdown, and written answers */
+#div1 {
+    height: 200px;
+	width: 80%;
+	padding: 10px;
+    margin: 0 auto;
+	background-color: hotpink;
+    border-style: solid;
+	border-width: 5px;
+    border-color: black;
+    overflow-y: auto; /* allows scrolling if content exceeds 200px */
+}
+
+/* Map container */
+#mapdiv {
+	height: 500px;
+	width: 80%;
+	margin: 0 auto;
+	border: 3px solid black;
+}
+
+
+/* Target only <p> elements with IDs inside div1 (e.g., #q2, #q4, etc.) */
+#div1 p[id^="q"] {
+	background-color: #fff8dc;       /* light yellow background */
+	color: #000;                     /* black text */
+	font-family: Arial, sans-serif;
+	font-size: 14px;
+	line-height: 1.4em;
+	padding: 8px 10px;
+	margin: 6px 0;
+	border-left: 6px solid #000;  
+	border-radius: 4px;
+}
+
+/* Optional: make code snippets stand out inside the paragraphs */
+#div1 code {
+	background-color: #eee;
+	padding: 2px 5px;
+	border-radius: 3px;
+	font-family: Consolas, monospace;
+}

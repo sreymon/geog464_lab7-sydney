@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width">
+        <title>GEOG 464 - Lab 7</title>
+        
+		<!-- External stylesheet -->
+		<link rel="stylesheet" href="css/styles.css">
+
+		<!-- Leaflet CSS -->
+		<link rel="stylesheet" type="text/css" href="lib/leaflet/leaflet.css" />
+
+		<!-- Leaflet JS -->
+		<script type="text/javascript" src="lib/leaflet/leaflet.js"></script>
+
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 0;
+                background: #f4f4f4;
+            }
+
+            #div1 {
+                padding: 20px;
+                background-color: #fff;
+                border-bottom: 1px solid #ccc;
+            }
+
+            h1 {
+                margin-top: 0;
+            }
+
+            select {
+                margin-top: 10px;
+                padding: 5px;
+                font-size: 16px;
+            }
+
+            #mapdiv {
+                height: 600px;
+                width: 100%;
+            }
+
+            p {
+                font-size: 15px;
+                color: #333;
+            }
+        </style>
+    </head>
+
+    <body>
+        <!-- Page header and dropdown -->
+        <div id="div1">
+            <h1>GEOG 464 - Lab 7: Fetching and Styling GeoJSON Data</h1>
+            <p>Use the dropdown below to load one of the maps:</p>
+
+            <!-- Dropdown menu for map selection -->
+            <select id="mapdropdown">
+                <option value="map0" selected disabled>Load a map</option>
+                <option value="mapa">Map A - Train Stations</option>
+                <option value="mapb">Map B - Megacities</option>
+            </select>
+
+            <!-- Written answer placeholders -->
+            <h2>Written Questions</h2>
+            <p id="q2">
+				Q2: The "styleAll()" function defines a style object containing 
+				visual settings like color, stroke, and opacity for map features. The conditional statement checks if 
+				the geometry type is a Point and applies specific styling (e.g., fill color, radius). The function 
+				returns this object so Leaflet knows how to draw each feature.
+			</p>
+
+            <p id="q4">
+				Q4: In "onEachFeature", the "feature" variable represents the GeoJSON data (geometry and 
+				properties), while the "layer" variable is the Leaflet layer drawn on the 
+				map. Essentially, "feature" is the data, and "layer" is its visual 
+				representation.
+			</p>
+
+            <p id="q5">
+				Q5:The "layer.options.fill" is a style property controlling how the layer is visually 
+				rendered (filled or not). "layer.getLatLng()" is a method returning the layer’s coordinates. The 
+				first changes appearance; the second provides spatial data.
+			</p>
+
+            <p id="q6">
+				Q6: When "fill = false" and "radius = 80", the circle markers appear as large hollow outlines with 
+				no interior color.
+			</p>
+        </div>
+
+        <!-- Map container -->
+        <div id="mapdiv"></div>
+
+        <!-- Link external JavaScript file -->
+        <script type="text/javascript" src="js/main.js"></script>
+    </body>
+</html>
