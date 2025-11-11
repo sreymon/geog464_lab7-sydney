@@ -71,7 +71,7 @@ function styleAll(feature, latlng) {
 }
 
 function addPopups(feature, layer) {
-	let popupContent = feature.properties.STATION || feature.properties.City || "No Name";
+	let popupContent = feature.properties.stat_num || feature.properties.City;
 	layer.bindPopup(`<b>${popupContent}</b>`);
 }
 
@@ -120,3 +120,4 @@ document.addEventListener("DOMContentLoaded", function() {
 		loadMap(this.value);
 	});
 });
+
